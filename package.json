@@ -1,0 +1,19 @@
+{
+  "name": "modulo-1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Cesar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "dependencies": {
+    "dayjs": "^1.11.23",
+    "nodemon": "^3.1.14"
+  }
+}
